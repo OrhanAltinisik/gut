@@ -18,18 +18,18 @@
   --kapak: #1d1546; --kapak-2: #2a2063;
   --sari: #ffd23f; --pembe: #ff4fa3; --dogru: #13a85b; --yanlis: #e5304a;
   --golge: 0 10px 22px -8px rgba(0, 0, 0, .4), 0 2px 4px rgba(0, 0, 0, .18);
-  --sayfa: #ff4fa3; --sayfa-yazi: #2a0618; --sayfa-koyu: #b3135f;
+  --sayfa: #ff6a3d; --sayfa-yazi: #2b0b00; --sayfa-koyu: #b8380f;
   --kagit: #ffffff; --murekkep: #1d1830; --soluk: #5d5873; --cizgi: #ece9f4; --fosfor: #fff1a8;
   --govde: "Atkinson", "Segoe UI", system-ui, sans-serif;
   --tok: "Rubik", "Segoe UI", system-ui, sans-serif;
   --olcek: 1; --aralik: 1.75; --olcu: 62ch;
 }
-[data-kitap="daginik"] { --sayfa: #f30b96; --sayfa-yazi: #2a0618; --sayfa-koyu: #a10763; }
-[data-kitap="kurbaga"] { --sayfa: #f7bad2; --sayfa-yazi: #2a0618; --sayfa-koyu: #c2185b; }
-[data-kitap="hakan"]   { --sayfa: #f96699; --sayfa-yazi: #2a0618; --sayfa-koyu: #b3135f; }
-[data-kitap="yesim"]   { --sayfa: #b01a45; --sayfa-yazi: #ffffff; --sayfa-koyu: #ff8fb8; }
+[data-kitap="daginik"] { --sayfa: #f30b96; --sayfa-yazi: #2b0b00; --sayfa-koyu: #b8380f; }
+[data-kitap="kurbaga"] { --sayfa: #f7bad2; --sayfa-yazi: #052b14; --sayfa-koyu: #157a3b; }
+[data-kitap="hakan"]   { --sayfa: #f96699; --sayfa-yazi: #ffffff; --sayfa-koyu: #2440c4; }
+[data-kitap="yesim"]   { --sayfa: #b01a45; --sayfa-yazi: #ffffff; --sayfa-koyu: #5530d0; }
 [data-kitap="kedi"]    { --sayfa: #ff4fa3; --sayfa-yazi: #2a0618; --sayfa-koyu: #b3135f; }
-[data-kitap="gorundugu"] { --sayfa: #ff8fc4; --sayfa-yazi: #2a0618; --sayfa-koyu: #c2185b; }
+[data-kitap="gorundugu"] { --sayfa: #d1a22a; --sayfa-yazi: #062a28; --sayfa-koyu: #0f7f79; }
 
 :root[data-kagit="saman"] { --kagit: #f6eedb; --murekkep: #2b2116; --soluk: #5c4c37; --cizgi: #e9dfc6; --fosfor: #ffe58a; }
 :root[data-kagit="gece"] { --kagit: #17152a; --murekkep: #ece9f6; --soluk: #b4aecb; --cizgi: #2c2848; --fosfor: #5c4f00; }
