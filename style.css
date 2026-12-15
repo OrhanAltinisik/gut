@@ -24,12 +24,12 @@
   --tok: "Rubik", "Segoe UI", system-ui, sans-serif;
   --olcek: 1; --aralik: 1.75; --olcu: 62ch;
 }
-[data-kitap="daginik"] { --sayfa: #ff6a3d; --sayfa-yazi: #2b0b00; --sayfa-koyu: #b8380f; }
-[data-kitap="kurbaga"] { --sayfa: #34c768; --sayfa-yazi: #052b14; --sayfa-koyu: #157a3b; }
-[data-kitap="hakan"]   { --sayfa: #3d63ff; --sayfa-yazi: #ffffff; --sayfa-koyu: #2440c4; }
-[data-kitap="yesim"]   { --sayfa: #7b4dff; --sayfa-yazi: #ffffff; --sayfa-koyu: #5530d0; }
+[data-kitap="daginik"] { --sayfa: #f30b96; --sayfa-yazi: #2b0b00; --sayfa-koyu: #b8380f; }
+[data-kitap="kurbaga"] { --sayfa: #f7bad2; --sayfa-yazi: #052b14; --sayfa-koyu: #157a3b; }
+[data-kitap="hakan"]   { --sayfa: #f96699; --sayfa-yazi: #ffffff; --sayfa-koyu: #2440c4; }
+[data-kitap="yesim"]   { --sayfa: #b01a45; --sayfa-yazi: #ffffff; --sayfa-koyu: #5530d0; }
 [data-kitap="kedi"]    { --sayfa: #ff4fa3; --sayfa-yazi: #2a0618; --sayfa-koyu: #b3135f; }
-[data-kitap="gorundugu"] { --sayfa: #2ad1c9; --sayfa-yazi: #062a28; --sayfa-koyu: #0f7f79; }
+[data-kitap="gorundugu"] { --sayfa: #d1a22a; --sayfa-yazi: #062a28; --sayfa-koyu: #0f7f79; }
 
 :root[data-kagit="saman"] { --kagit: #f6eedb; --murekkep: #2b2116; --soluk: #5c4c37; --cizgi: #e9dfc6; --fosfor: #ffe58a; }
 :root[data-kagit="gece"] { --kagit: #17152a; --murekkep: #ece9f6; --soluk: #b4aecb; --cizgi: #2c2848; --fosfor: #5c4f00; }
