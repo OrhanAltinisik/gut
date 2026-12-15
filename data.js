@@ -1,0 +1,273 @@
+// Kitaplar, yarışma soruları ve alıştırmalar.
+// Yarışma sorularında doğru cevap her zaman options[0]'dır; uygulama şıkları karıştırır.
+window.DATA = {
+  groups: [
+    { id: "kucuk", title: "6-7-8 Yaş", emoji: "🌱", color: "#ff8a3d", time: 25, books: ["daginik", "kurbaga"] },
+    { id: "buyuk", title: "9-10 Yaş", emoji: "🚀", color: "#5b6cff", time: 20, books: ["hakan", "yesim"] },
+  ],
+  books: {
+    daginik: {
+      title: "Dağınık Çocuk",
+      emoji: "🧦",
+      color: "#ff8a3d",
+      paragraphs: [
+        "Bir zamanlar çok dağınık bir çocuk varmış. Eşyalarını sürekli dağıtır, odasını hiç toplamazmış. Bir gün çocuk okula gittikten sonra odadaki eşyalar arasında konuşmaya başlamış.",
+        "Ceket, ders kitabına “Sen neden yerdesin?” diye sormuş. Ders kitabı, “Dağınık çocuk beni okula giderken aradı ama bulamadı. Bulamayınca fark etmeden üzerime basıp gitti.” demiş.",
+        "Çorap, “Ben üç gündür buradayım. Yatağın altında sıkışıp kaldım. Kimse beni görmüyor.” diye yakınıp durmuş. Gömlek ise “Ben de dolaptaydım ama beni dolaptan çıkarttı sonra yere attı. Üstelik sürekli üstüme basıyor. Bu yüzden her yerim buruştu.” demiş.",
+        "Pantolon bütün eşyalara, “Dağınık çocuk benim cebimde bir otobüs bileti unutmuş. Haydi, hep birlikte otobüse binip gidelim.” demiş. Bu fikir, dağılan eşyaların çok hoşuna gitmiş ve yola koyulmuş.",
+        "Otobüs onları güzel, yemyeşil bir kıra götürmüş. Eşyalar burada oynayıp hiç umursamadan çamurda kirlenmişler. Daha sonra eve dönmüşler.",
+        "Okuldan gelen dağınık çocuk eşyalarını eskisinden daha kötü, yıpranmış ve kirli görünce odasını dağıttığı için çok pişman olmuş.",
+      ],
+      quiz: [
+        { q: "Ders kitabı neden yerdeymiş?", options: ["Çocuk onu bulamamış, üzerine basıp gitmiş", "Rüzgâr onu yere düşürmüş", "Kedi onu masadan itmiş", "Çocuk onu okumak için açmış"] },
+        { q: "Çorap nerede sıkışıp kalmış?", options: ["Yatağın altında", "Dolabın içinde", "Okul çantasında", "Masanın üstünde"] },
+        { q: "Çorap kaç gündür oradaymış?", options: ["Üç gündür", "Bir gündür", "İki gündür", "Beş gündür"] },
+        { q: "Gömleğin her yeri neden buruşmuş?", options: ["Çocuk sürekli üstüne bastığı için", "Yağmurda ıslandığı için", "Çamaşır makinesinde kaldığı için", "Dolapta sıkıştığı için"] },
+        { q: "Otobüs bileti kimin cebinde unutulmuş?", options: ["Pantolonun", "Ceketin", "Gömleğin", "Çorabın"] },
+        { q: "Otobüs eşyaları nereye götürmüş?", options: ["Yemyeşil bir kıra", "Deniz kenarına", "Okula", "Büyük bir markete"] },
+        { q: "Eşyalar kırda ne yapmış?", options: ["Oynayıp çamurda kirlenmişler", "Çiçek toplamışlar", "Uyuyup dinlenmişler", "Dereye girip yıkanmışlar"] },
+        { q: "Çocuk eşyalarını kirli görünce ne hissetmiş?", options: ["Çok pişman olmuş", "Çok sevinmiş", "Kahkahalarla gülmüş", "Hiç umursamamış"] },
+        { q: "Bu hikâye bize ne öğretiyor?", options: ["Eşyalarımızı düzenli tutmalıyız", "Bütün gün oyun oynamalıyız", "Her gün otobüse binmeliyiz", "Eşyalarımızı yere atabiliriz"] },
+      ],
+      exercises: [
+        {
+          src: "kitap", type: "mc", title: "Doğru Olanı İşaretleyelim", items: [
+            { q: "Hikâyedeki çocuk nasıl biriymiş?", options: ["düzenli", "dağınık", "sinirli"], answer: 1 },
+            { q: "Çocuk okula gittikten sonra ne olmuş?", options: ["Eşyalar konuşmaya başlamış.", "Eşyalar kaybolmuş.", "Eşyalar ağlamaya başlamış."], answer: 0 },
+            { q: "Pantolon bütün eşyalara ne demiş?", options: ["Oyun oynayalım.", "Şarkı söyleyelim.", "Otobüse binip gidelim."], answer: 2 },
+            { q: "Hikâyenin başlığı nedir?", options: ["Dağınık Çocuk", "Eşyalar", "Mutsuz Çocuk"], answer: 0 },
+          ],
+        },
+        {
+          src: "kitap", type: "fill", title: "Dolduralım", hint: "Hikâyeye göre cümlelerdeki boşlukları dolduralım.",
+          bank: ["eşyalarını", "yere attı", "yemyeşil", "kitaplarını", "karlı"],
+          items: [
+            { text: "Dağınık çocuk sürekli ___ dağıtırmış.", answers: ["eşyalarını"] },
+            { text: "Ben dolaptaydım ama beni çıkarıp ___ .", answers: ["yere attı"] },
+            { text: "Otobüs onları güzel ___ bir kıra götürmüş.", answers: ["yemyeşil"] },
+          ],
+        },
+        {
+          src: "kitap", type: "open", title: "Cevaplayalım", hint: "Soruları verilen cümleye göre cevaplayalım.",
+          sentence: "Dağınık çocuk okuldan gelince odasını dağıttığı için çok pişman olmuş.",
+          choices: ["Dağınık çocuk", "Çok pişman olmuş", "Okuldan gelince", "Odasını dağıttığı için"],
+          items: [
+            { q: "Kim?", answer: "Dağınık çocuk" },
+            { q: "Ne olmuş?", answer: "Çok pişman olmuş" },
+            { q: "Ne zaman?", answer: "Okuldan gelince" },
+            { q: "Niçin?", answer: "Odasını dağıttığı için" },
+          ],
+        },
+        {
+          src: "ek", type: "tf", title: "Doğru mu, Yanlış mı?", items: [
+            { q: "Çocuk odasını her gün toplarmış.", answer: false },
+            { q: "Eşyalar otobüse binip kıra gitmiş.", answer: true },
+            { q: "Gömlek yatağın altında sıkışıp kalmış.", answer: false },
+            { q: "Eşyalar kırda çamurda kirlenmiş.", answer: true },
+          ],
+        },
+      ],
+    },
+
+    kurbaga: {
+      title: "Kibirli Kurbağa",
+      emoji: "🐸",
+      color: "#2fb36d",
+      paragraphs: [
+        "Dere kenarında birisi şişko, diğeri sıska iki kurbağa yaşarmış. Şişko kurbağa kendini beğenen, kibrinden dolayı diğer hayvanlar tarafından pek sevilmeyen bir kurbağaymış. Sıska kurbağa kibirli kurbağanın aksine bütün hayvanlarla iyi geçinen, sevgi dolu bir kurbağaymış.",
+        "Bir sabah sıska kurbağanın canı sıkılmış ve şişko kurbağa ile yarış yapmak istediğini söylemiş. Şişko kurbağa kibrinden dolayı önce sıska kurbağa ile dalga geçmiş. Ardından “Bir bana bak, bir de kendine. Ben ne kadar güçlüyüm. Sen ise üflesem yıkılacak gibisin. Nasıl benimle yarışmayı düşünürsün.” diye söylenmiş.",
+        "Sıska kurbağa ise “Güçlü görünebilirsin ama benimle yarışmayı göze alamayacak kadar korkaksın.” diyerek şişko kurbağayı kızdırmış. Bu cümlenin üzerine şişko kurbağa yarışmayı kabul etmiş. Zıplayarak, yüz metre yolu kim daha çabuk bitirirse yarışı kazanacak, kaybeden ise bir hafta kazanana hizmet edecekmiş.",
+        "Sıska kurbağa düzenli beslenip her gün spor yaptığı için sağlıklıymış ve bacak kasları çok güçlüymüş. Şişko kurbağa ise güçlü görünmek için her bulduğunu yediğinden ve hareket etmediğinden güçlü görünse de kasları hiç gelişmemiş.",
+        "Tabii ki sıska kurbağa yarışmayı kazanmış. Kibirli olan şişko kurbağa ise başkalarını küçük görmemesi gerektiğini anlamış.",
+      ],
+      quiz: [
+        { q: "Kurbağalar nerede yaşarmış?", options: ["Dere kenarında", "Ormanın içinde", "Deniz kıyısında", "Bir bahçede"] },
+        { q: "Hikâyedeki kibirli kurbağa hangisi?", options: ["Şişko kurbağa", "Sıska kurbağa", "Yaşlı kurbağa", "Yavru kurbağa"] },
+        { q: "Sıska kurbağa nasıl bir kurbağaymış?", options: ["Herkesle iyi geçinen, sevgi dolu", "Kendini beğenen", "Çok kavgacı", "Çok tembel"] },
+        { q: "Yarış yapmayı kim istemiş?", options: ["Sıska kurbağa", "Şişko kurbağa", "Derede yaşayan bir balık", "Bütün hayvanlar"] },
+        { q: "Yarışı kaybeden ne yapacakmış?", options: ["Bir hafta kazanana hizmet edecek", "Dereden taşınacak", "Herkese şarkı söyleyecek", "Bir ay hiç zıplamayacak"] },
+        { q: "Yarışı kim kazanmış?", options: ["Sıska kurbağa", "Şişko kurbağa", "Berabere bitmiş", "Kimse bitirememiş"] },
+        { q: "Şişko kurbağa sonunda ne anlamış?", options: ["Başkalarını küçük görmemesi gerektiğini", "Daha çok yemesi gerektiğini", "Hiç yarışmaması gerektiğini", "Dereden gitmesi gerektiğini"] },
+        { q: "“Kibirli” ne demektir?", options: ["Kendini beğenip başkalarını küçük gören", "Çok çalışkan olan", "Utangaç olan", "Herkese yardım eden"] },
+      ],
+      exercises: [
+        {
+          src: "kitap", type: "mc", title: "Doğru Olanı İşaretleyelim", items: [
+            { q: "Metne göre hangisi dere kenarında yaşayan hayvanlardan değildir?", options: ["sıska kurbağa", "yaşlı kurbağa", "şişko kurbağa"], answer: 1 },
+            { q: "Şişko kurbağa hangi özelliğinden dolayı diğer hayvanlar tarafından sevilmiyormuş?", options: ["Kibrinden dolayı", "Sinirli olmasından dolayı", "Şişko olmasından dolayı"], answer: 0 },
+            { q: "Sıska kurbağanın sağlıklı olmasının nedeni nedir?", options: ["Çok yemek yemesi", "Düzenli beslenip her gün spor yapması", "Hareket etmemesi"], answer: 1 },
+            { q: "Yarış yapan iki kurbağa kaç metre yolu tamamlamış?", options: ["250", "100", "150"], answer: 1 },
+          ],
+        },
+        {
+          src: "kitap", type: "fill", title: "Cümleleri Tamamlayalım", hint: "Aşağıdaki cümleleri metne uygun ifadelerle tamamlayalım.",
+          bank: ["zıplayarak", "şişko", "sevgi", "bacak kasları", "sıska"],
+          items: [
+            { text: "Dere kenarında birisi ___ , diğeri ___ iki kurbağa yaşarmış.", answers: ["şişko", "sıska"] },
+            { text: "Sıska kurbağa bütün hayvanlarla iyi geçinen ___ dolu bir kurbağaymış.", answers: ["sevgi"] },
+            { text: "___ yüz metre yolu kim daha çabuk bitirirse yarışı kazanacakmış.", answers: ["zıplayarak"] },
+            { text: "Sıska kurbağanın ___ çok güçlüymüş.", answers: ["bacak kasları"] },
+          ],
+        },
+        {
+          src: "ek", type: "tf", title: "Doğru mu, Yanlış mı?", items: [
+            { q: "Şişko kurbağa bütün hayvanlarla iyi geçinirmiş.", answer: false },
+            { q: "Yarışı kaybeden bir hafta kazanana hizmet edecekmiş.", answer: true },
+            { q: "Şişko kurbağa her gün spor yaparmış.", answer: false },
+            { q: "Yarışı sıska kurbağa kazanmış.", answer: true },
+          ],
+        },
+      ],
+    },
+
+    hakan: {
+      title: "Meraklı Hakan",
+      emoji: "🔎",
+      color: "#5b6cff",
+      paragraphs: [
+        "Hakan çok sevimli bir çocukmuş. Ancak bir kötü huyu varmış. O da çok meraklı olmasıymış. O kadar meraklıymış ki mahallesindeki herkes nerede, ne yapıyor biliyormuş. Ailesi bu huyundan dolayı onu hep uyarıyormuş ama o yine de merakından vazgeçmiyormuş.",
+        "Bir sabah parka oynamaya gitmiş. Arkadaşlarıyla birlikte oynarken parkın köşesinde bir otobüs olduğunu görmüş. Merakla hemen otobüsün yanına gitmiş. Muavin bagajdaki valizleri düzenliyormuş. Hakan bagajın içine girmiş, merakla bagajın içini incelemeye başlamış. Birden bagaj kapıları kapanmış ve otobüs hareket etmiş. Hakan bağırmış ama sesini duyuramamış. Korkmuş, çok ağlamış sonra da oturduğu yerde uyuyakalmış.",
+        "Üç saat sonra otobüs mola vermiş. Muavin bagajı açmış. Hakan’ı görünce çok şaşırmış. Hemen uyandırmış ve kim olduğunu, oraya nasıl geldiğini sormuş. Hakan da tek tek anlatmış. Muavin Hakan’ı mola yerindeki karakola teslim etmiş. Neyse ki Hakan annesinin ve babasının telefon numarasını biliyormuş. Polisler babasını arayıp durumu babasına anlatmışlar. Annesi ve babası akşam karakoldan Hakan’ı almışlar.",
+        "Hakan ailesinin ne kadar üzüldüğünü fark etmiş. Ailesinden özür dileyip bir daha meraklı olup her şeyle ilgilenmeyeceğine söz vermiş.",
+      ],
+      quiz: [
+        { q: "Hakan bir sabah nereye gitmiş?", options: ["Parka", "Okula", "Pazara", "Deniz kenarına"] },
+        { q: "Hakan parkın köşesinde ne görmüş?", options: ["Bir otobüs", "Bir kamyon", "Bir uçurtma", "Bir polis arabası"] },
+        { q: "Muavin ne yapıyormuş?", options: ["Bagajdaki valizleri düzenliyormuş", "Bilet satıyormuş", "Otobüsü yıkıyormuş", "Yolcuları sayıyormuş"] },
+        { q: "Hakan nereye girmiş?", options: ["Otobüsün bagajına", "Şoför koltuğuna", "Bir dükkâna", "Bir valizin içine"] },
+        { q: "Bagaj kapıları kapanınca Hakan ne yapmış?", options: ["Bağırmış, ağlamış, sonra uyuyakalmış", "Şarkı söylemiş", "Kapıyı kırıp çıkmış", "Babasını telefonla aramış"] },
+        { q: "Muavin Hakan’ı nereye teslim etmiş?", options: ["Karakola", "Hastaneye", "Bir okula", "Bir otele"] },
+        { q: "Annesi ve babası Hakan’ı ne zaman almış?", options: ["Akşam", "Sabah", "Ertesi gün", "Öğle vakti"] },
+        { q: "“Muavin” ne demektir?", options: ["Şoförün yardımcısı", "Otobüs yolcusu", "Polis memuru", "Bilet gişesi"] },
+        { q: "“Mola” ne demektir?", options: ["Yolculukta dinlenmek için duraklama", "Yolcu çantası", "Otobüsün bagajı", "Şoförün yardımcısı"] },
+      ],
+      exercises: [
+        {
+          src: "kitap", type: "mc", title: "Doğru Olanı İşaretleyelim", items: [
+            { q: "Hakan’ın kötü huyu nedir?", options: ["Hızlı olması", "Meraklı olması", "Yalan söylemesi"], answer: 1 },
+            { q: "Hakan kaç saat sonra kapalı kaldığı bagajdan kurtulmuş?", options: ["2", "3", "4"], answer: 1 },
+            { q: "Hakan’ın ailesine nasıl ulaşılmış?", options: ["Annesini ve babasını telefonla aramışlar.", "Annesi ve babası da aynı otobüsteymiş.", "Polis arabasıyla evlerine gitmişler."], answer: 0 },
+            { q: "Hakan kötü huyundan neden vazgeçmiş?", options: ["Arkadaşlarının ısrarıyla vazgeçmiş.", "Başına gelenlerden bıkmış.", "Ailesinin çok üzüldüğünü fark etmiş."], answer: 2 },
+          ],
+        },
+        {
+          src: "kitap", type: "match", title: "Eşleştirme", hint: "Kelimeleri anlamlarıyla eşleştirelim.",
+          items: [
+            ["Muavin", "Şoförün yardımcısı."],
+            ["Bagaj", "Yolcu taşıtlarında yüklerin konulduğu yer."],
+            ["Valiz", "Yolculukta içine eşya konulan çanta."],
+            ["Mola", "Yolculukta, yorgunluğu ve ihtiyaçları gidermek için duraklama."],
+          ],
+        },
+        {
+          src: "ek", type: "tf", title: "Doğru mu, Yanlış mı?", items: [
+            { q: "Hakan parkta tek başına oynuyormuş.", answer: false },
+            { q: "Hakan bagajda uyuyakalmış.", answer: true },
+            { q: "Muavin Hakan’ı hastaneye götürmüş.", answer: false },
+            { q: "Hakan annesinin ve babasının telefon numarasını biliyormuş.", answer: true },
+            { q: "Hakan ailesinden özür dilemiş.", answer: true },
+          ],
+        },
+      ],
+    },
+
+    yesim: {
+      title: "Yemeye İzin Yok",
+      emoji: "🌙",
+      color: "#9b4dff",
+      paragraphs: [
+        "Güzel bir sonbahar günüydü. Yeşim, ailesiyle birlikte ilçede yaşayan büyükannesini ve dedesini ziyarete gidiyordu. Anne ve babası ön koltukta sohbet ederlerken Yeşim yol üzerindeki köyleri, dağları, dereleri, hayvanları seyrederek yolculuğun tadına varıyordu.",
+        "Aradan saatler geçti. Yeşim acıktığını, susadığını hissetti. Yanına aldığı bisküvi ve meyve suları çoktan tükenmişti.",
+        "– Mola vermeyecek miyiz, diye sordu. Çok acıktım.",
+        "Annesi,",
+        "– İlçeye az kaldı kızım, diye cevap verdi. Büyükannen, kim bilir ne güzel yemekler hazırlamıştır. Biraz beklersen atıştırmak yerine onlardan yersin.",
+        "Babası,",
+        "– İsterseniz sizi kısa yoldan götürebilirim, dedi ve arabayı bir dağ yoluna sürdü.",
+        "Burası anayol kadar iyi durumda değildi. Ancak manzarası oldukça güzeldi. Ortasından yemyeşil bir derenin kıvrıla kıvrıla aktığı vadiye doğru indiler. Aşağıda küçük ve şirin bir köy görünüyordu. Neşe içinde yola devam ederlerken araba sarsılmaya başladı. Neler olduğunu anlamak için durup dışarı çıktılar. Yola düşen bir bahçe çitinin telleri, lastiklere saplanmış ve iki lastik patlamıştı.",
+        "– Bu nasıl olur, dedi Yeşim’in babası şaşkınlıkla. Üstelik bir tek yedek lastiğimiz var. Birini değiştirsem bile diğerine bir şey yapamam ve patlak lastikle yola devam edemeyiz.",
+        "– Hay Allah, dedi Yeşim’in annesi. İlçeye bu kadar yaklaşmışken neyin nesi bu şimdi?",
+        "Akşam oluyordu. Bir süre, kendilerine yardımcı olabilecek bir aracın yoldan geçmesini beklediler. Ama bu dağ yolundan, üstelik bu saatte gelip geçen hiç kimse olmuyordu.",
+        "– Yapabileceğimiz bir tek şey var, dedi Yeşim’in babası. Köye gidip yardım istemek.",
+        "Bahçelerin, bağların arasından vadideki köye doğru indiler. Köy oldukça tenha görünüyordu. Dağdan inen bir çoban sürüyü salmış, evine gidiyordu. Hayvanlar üçer beşer evlere dağıldılar. Belli ki her biri kendi yolunu biliyordu.",
+        "Yeşim ve ailesi, köy meydanında yardım isteyecek hiç kimseyi bulamayınca en yakın evin kapısını çaldılar. Usulca aralanan kapının ardında yaşlı bir çift vardı. Yeşim’in babası, olup biteni bir çırpıda anlattı ve yardımcı olup olamayacaklarını sordu.",
+        "Yaşlı adam gülümseyerek,",
+        "– Buyurun beyim, misafirimiz olun. Elbet bir çaresini buluruz, diyerek onları içeri davet etti.",
+        "Yeşim’in buna itirazı olamazdı. Üşümüştü ve midesi isyan etmek üzereydi. Anne ve babası, bu cömert teklifi kabul etmek istemeseler de ev sahibinin Anadolu insanına has sıcak ve samimi ısrarı onları içeriye sürükledi. Çıtırdayarak yanan ocağın önüne bir yer sofrası kurulmuştu. Yemek, sıcak tarhana çorbası, zeytin ve köy ekmeğinden ibaretti. Birlikte sofraya oturdular. Yeşim, odayı dolduran tarhana kokusunu doya doya içine çekerek kaşığı çorbaya daldırdı ve hemen ağzına götürdü. Bir kaşık, bir kaşık daha… Öyle acıkmıştı ki daha önce yediği en güzel yemeklerden bile bu kadar lezzet almadığını düşündü.",
+        "Yeşim ve ailesi, ev sahiplerinin ısrarı üzerine geceyi bu küçük ve şirin köyde geçirmeye karar verdiler. Zaten bu saatten sonra büyükanneyi ve dedeyi arayarak bildirmekten başka yapabilecekleri hiçbir şey yoktu.",
+        "Yeşim gecenin ilerleyen saatlerinde uyandı. Loş odada sessiz bir telaş vardı. Ocak yine çıtırdayarak yanıyordu. İçeriye bu kez gözleme ve kekik kokusu yayılmıştı. Yeşim, ertesi gün mübarek Ramazan ayının ilk günü olduğunu hatırladı. Ev halkı sahura kalkmış olmalıydı. Heyecanla yataktan fırlayarak onlara katıldı. Sıcak gözlemenin ardından taze kekik çayını yudumlarken orucun emredilmesinin sebebini öğrenmek istedi.",
+        "– Belki de verdiği nimetlerin değerini, fakirlerin çektiği sıkıntıyı anlamamız ve onlara yardımcı olmamız için, dedi babası.",
+        "Yeşim bir gün önce yaşadıklarını hatırladı. Yolda kalıp saatlerce açlık çekmeseydi o tarhana çorbası, dünyanın en güzel yemeğine dönüşür müydü? Demek oruç, Allah’ın sayısız nimetlerinin kıymetini anlamamızı sağlıyordu. Böylece O’na şükretmeyi de hatırlamış oluyorduk.",
+        "Yaşlı ev sahibi aksakalını sıvazlayarak,",
+        "– Vakit doldu, dedi.",
+        "Yeşim,",
+        "– Oruç başladı, değil mi, dedi heyecanla. Yemeye izin yok!",
+        "– Evet, kızım, diye cevap verdi annesi. Burada misafir olduğumuz gibi dünyada da misafiriz. Mülk sahibi “Buyurun.” deyince yiyeceğiz. Onun izin verdiklerini, helal kıldıklarını yiyeceğiz, harama el uzatmayacağız.",
+        "– Orucunun güzel olmasını istiyorsan midenle beraber diğer âzâlarına da oruç tutturacaksın, onları da haramdan koruyacaksın, dedi babası.",
+        "– Bunu nasıl yapacağım, diye sordu Yeşim.",
+        "Babası şöyle cevap verdi:",
+        "– Dilini ve kulağını yalandan, dedikodudan, fena sözlerden koruyacak, Kur’ân ve salâvatla meşgul edeceksin. Gözünü hoş olmayan manzaraları seyretmekten alıkoyacaksın.",
+        "Ertesi sabah köy halkının yardımıyla patlak lastikler değiştirildi. Yeşim ve ailesi, kendilerini misafir eden ev sahibiyle vedalaşıp yola koyuldular. Geride, kısa sürede kurulan bir dostluk ve hoş anılar bıraktılar.",
+        "Yeşim, Ramazan ayı boyunca oruçlarını tutmaya gayret etti. Buna güç yetirebildiğini gördükçe kendisine olan güveni artıyor, daha da önemlisi Ramazan ayını dolu dolu değerlendirmenin mutluluğunu yaşıyordu.",
+      ],
+      quiz: [
+        { q: "Hikâye hangi mevsimde geçiyor?", options: ["Sonbahar", "Yaz", "Kış", "İlkbahar"] },
+        { q: "Yeşim ve ailesi kimi ziyarete gidiyormuş?", options: ["Büyükannesini ve dedesini", "Teyzesini", "Öğretmenini", "Okul arkadaşını"] },
+        { q: "Yeşim’in yanına aldığı yiyecekler nelermiş?", options: ["Bisküvi ve meyve suyu", "Simit ve ayran", "Elma ve armut", "Sandviç ve süt"] },
+        { q: "Babası kısa yoldan gitmek için arabayı nereye sürmüş?", options: ["Bir dağ yoluna", "Otoyola", "Sahil yoluna", "Şehir merkezine"] },
+        { q: "Arabanın kaç lastiği patlamış?", options: ["İki", "Bir", "Üç", "Dört"] },
+        { q: "Lastikler neden patlamış?", options: ["Yola düşen bahçe çitinin telleri saplanmış", "Lastikler çok eskiymiş", "Büyük bir taşa çarpmışlar", "Yolda çivi varmış"] },
+        { q: "Yardım istemek için nereye gitmişler?", options: ["Vadideki köye", "İlçeye", "Benzin istasyonuna", "Bir karakola"] },
+        { q: "Çaldıkları kapıyı kim açmış?", options: ["Yaşlı bir çift", "Bir çoban", "Köyün muhtarı", "Küçük bir çocuk"] },
+        { q: "Akşam sofrasında hangi çorba varmış?", options: ["Tarhana çorbası", "Mercimek çorbası", "Ezogelin çorbası", "Domates çorbası"] },
+        { q: "Sahurda ne yiyip içmişler?", options: ["Gözleme ve kekik çayı", "Menemen ve süt", "Simit ve ayran", "Pilav ve hoşaf"] },
+        { q: "Ertesi gün hangi ayın ilk günüymüş?", options: ["Ramazan", "Şevval", "Recep", "Muharrem"] },
+        { q: "Babasına göre oruç neden emredilmiş olabilir?", options: ["Nimetlerin değerini ve fakirlerin sıkıntısını anlamamız için", "Daha çok uyumamız için", "Yemek yapmayı öğrenmemiz için", "Erken kalkmayı alışkanlık yapmamız için"] },
+        { q: "Annesine göre burada misafir olduğumuz gibi nerede de misafiriz?", options: ["Dünyada", "Okulda", "Arabada", "İlçede"] },
+        { q: "Babası, Yeşim’e dilini ve kulağını nelerden korumasını söylemiş?", options: ["Yalandan, dedikodudan, fena sözlerden", "Soğuktan ve rüzgârdan", "Yüksek sesli müzikten", "Tatlı yiyeceklerden"] },
+        { q: "Patlak lastikler kimin yardımıyla değiştirilmiş?", options: ["Köy halkının", "Polislerin", "Dedesinin", "Bir tamircinin"] },
+        { q: "Yeşim oruç tutabildiğini gördükçe ne olmuş?", options: ["Kendine güveni artmış", "Çok sinirlenmiş", "Okula gitmek istememiş", "Hep uyumuş"] },
+      ],
+      exercises: [
+        {
+          src: "ek", type: "mc", title: "Doğru Olanı İşaretleyelim", items: [
+            { q: "Yeşim ve ailesi nereye gidiyordu?", options: ["Tatile, deniz kenarına", "İlçede yaşayan büyükannesi ve dedesine", "Okula"], answer: 1 },
+            { q: "Yolda kalmalarının sebebi nedir?", options: ["Benzinlerinin bitmesi", "İki lastiğin patlaması", "Yolu kaybetmeleri"], answer: 1 },
+            { q: "Yaşlı çift onlara nasıl davranmış?", options: ["Kapıyı açmamış", "Sıcak ve samimi bir şekilde misafir etmiş", "Yolu tarif edip göndermiş"], answer: 1 },
+            { q: "Tarhana çorbası Yeşim’e neden çok lezzetli gelmiş?", options: ["Çok acıkmış olduğu için", "Daha önce hiç çorba içmediği için", "İçinde şeker olduğu için"], answer: 0 },
+            { q: "Hikâyenin ana fikri hangisidir?", options: ["Uzun yolculuklar yorucudur.", "Oruç, nimetlerin kıymetini anlamamızı sağlar.", "Dağ yolları tehlikelidir."], answer: 1 },
+          ],
+        },
+        {
+          src: "ek", type: "fill", title: "Boşlukları Dolduralım", hint: "Kelime kutusundaki kelimelerle cümleleri tamamlayalım.",
+          bank: ["sonbahar", "tarhana", "yaşlı bir çift", "sahura", "dünyada", "kış"],
+          items: [
+            { text: "Güzel bir ___ günüydü.", answers: ["sonbahar"] },
+            { text: "Usulca aralanan kapının ardında ___ vardı.", answers: ["yaşlı bir çift"] },
+            { text: "Yemek, sıcak ___ çorbası, zeytin ve köy ekmeğinden ibaretti.", answers: ["tarhana"] },
+            { text: "Ev halkı ___ kalkmış olmalıydı.", answers: ["sahura"] },
+            { text: "Burada misafir olduğumuz gibi ___ da misafiriz.", answers: ["dünyada"] },
+          ],
+        },
+        {
+          src: "ek", type: "match", title: "Eşleştirme", hint: "Kelimeleri anlamlarıyla eşleştirelim.",
+          items: [
+            ["Sahur", "Oruç tutmak için gece kalkılarak yenen yemek."],
+            ["Vadi", "İki dağ arasındaki çukur yer."],
+            ["Tenha", "Kimsenin bulunmadığı, ıssız."],
+            ["Loş", "Az aydınlık."],
+            ["Cömert", "Elindekini başkalarıyla paylaşmayı seven."],
+          ],
+        },
+        {
+          src: "ek", type: "tf", title: "Doğru mu, Yanlış mı?", items: [
+            { q: "Yeşim ve ailesi yaz tatiline gidiyormuş.", answer: false },
+            { q: "Arabanın iki lastiği patlamış ama bir tane yedek lastik varmış.", answer: true },
+            { q: "Köye indiklerinde meydan çok kalabalıkmış.", answer: false },
+            { q: "Sahurda gözleme yemişler.", answer: true },
+            { q: "Lastikleri köy halkı değiştirmiş.", answer: true },
+          ],
+        },
+      ],
+    },
+  },
+};
