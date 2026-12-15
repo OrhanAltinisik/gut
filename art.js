@@ -295,12 +295,12 @@
   const mor = "#7b4dff";
   const kedi = (x = 0, y = 0, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">
     <path d="M70 70q22-4 20-26" fill="none" stroke="${K}" stroke-width="9" stroke-linecap="round"/>
-    <path d="M70 70q22-4 20-26" fill="none" stroke="${turuncu}" stroke-width="4" stroke-linecap="round"/>
-    <path d="M34 54q-4 22 4 30h24q8-8 4-30z" fill="${turuncu}" ${sw}/>
+    <path d="M70 70q22-4 20-26" fill="none" stroke="${dogru}" stroke-width="4" stroke-linecap="round"/>
+    <path d="M34 54q-4 22 4 30h24q8-8 4-30z" fill="${dogru}" ${sw}/>
     <path d="M30 80h18v14H26q-4 0-2-6zM52 80h18l2 8q2 6-2 6H52z" fill="${kahve}" ${sw}/>
     <path d="M28 82h20M52 82h20" stroke="${sari}" stroke-width="3"/>
-    <path d="M28 30l-2-18 14 10M72 30l2-18-14 10" fill="${turuncu}" ${sw}/>
-    <circle cx="50" cy="38" r="22" fill="${turuncu}" ${sw}/>
+    <path d="M28 30l-2-18 14 10M72 30l2-18-14 10" fill="${dogru}" ${sw}/>
+    <circle cx="50" cy="38" r="22" fill="${dogru}" ${sw}/>
     <path d="M18 18q32-16 64 0l-6 6H24z" fill="${mor}" ${sw}/>
     <path d="M66 10q12-10 22-4q-10 2-14 10" fill="${pembe}" ${sw}/>
     <circle cx="42" cy="38" r="5" fill="${beyaz}" stroke="${K}" stroke-width="2.5"/><circle cx="58" cy="38" r="5" fill="${beyaz}" stroke="${K}" stroke-width="2.5"/>
